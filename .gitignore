@@ -1,0 +1,24 @@
+# === Node.js / Backend & Frontend ===
+node_modules/
+npm-debug.log*
+
+
+# === React Frontend ===
+frontend/node_modules/
+
+
+# === Python IA ===
+__pycache__/
+*.pyc
+/IA/agri-env
+/IA/PlantVillage
+# === Smart Contract (Truffle/Ganache) ===
+build/
+cache/
+
+# === Logs ===
+*.log
+
+# === OS / Editor ===
+.DS_Store
+.vscode/
